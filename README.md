@@ -2,8 +2,6 @@
 
 Website of **Benighted Soul**, the French symphonic, progressive metal band. The site is **responsive** and **accessible** (WCAG 2.0 level AA).
 
-**https://benightedsoul.com**
-
 
 ## Performance
 
